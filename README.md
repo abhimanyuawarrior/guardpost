@@ -33,5 +33,5 @@ In the Sites page, paste a Google Maps share link to use its coordinates. If the
 
 The SQLite database is created as `guardpost.db` beside `app.py`. Firebase, when configured, stores each location event in `guard_location_history` and the most recent location per guard in `guard_locations`.
 
-The first login is `admin` / `Admin@123`; change it in Settings.
+
 ```
